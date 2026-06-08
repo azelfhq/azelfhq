@@ -1,16 +1,21 @@
-## Hi there 👋
+<h1 align="center">Azelf</h1>
 
-<!--
-**azelfhq/azelfhq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://img.shields.io/badge/Go-000000?style=for-the-badge&logo=go&logoColor=00F7FF"/>
+  <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=c%2B%2B&logoColor=00F7FF"/>
+  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=00F7FF"/>
+  <img src="https://img.shields.io/badge/asm-000000?style=for-the-badge&logo=asm&logoColor=00F7FF"/></p>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  Hey i'm a 23 year old developer with alot of experience in lowlevel development.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+<h3 align="center">Specialties</h3>
+
+<p align="center">
+  Reverse Engineering & Malware Research<br>
+  OS Development
+</p>
